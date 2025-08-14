@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <style>
+    :root {
+      --brand: #3b82f6; /* Tailwind blue-500 */
+      --brand-dark: #2563eb; /* blue-600 */
+      --muted: #e5e7eb; /* gray-200 */
+    }
+    body { font-family: 'Inter', sans-serif; }
+    h1,h2,h3,h4 { font-family: 'Space Grotesk', sans-serif; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col text-gray-800">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-30 bg-white/80 backdrop-blur shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2 font-bold">
+        <span class="material-icons text-blue-600">terrain</span>
+        <span class="text-lg leading-none">
+          
+          <span class="block">Civic</span>
+          <span class="block -mt-1">Clarity</span>
+        </span>
+      </a>
+
+      <button id="menuBtn" class="md:hidden p-2 rounded border border-gray-200">
+        <span class="material-icons">menu</span>
+      </button>
+
+      <nav id="navLinks" class="hidden md:flex items-center gap-6">
+        <a href="#home" class="hover:text-blue-600">Home</a>
+        <a href="#about" class="hover:text-blue-600">About</a>
+        <a href="#report" class="hover:text-blue-600">Report</a>
+        <a href="#dashboard" class="hover:text-blue-600">Dashboard</a>
+        <a href="auth.html" class="bg-blue-600 text-white  px-4 py-2 rounded hover:bg-blue-700">Login / Signup</a>
+
+      </nav>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-gray-100 bg-white">
+      <nav class="max-w-6xl mx-auto px-4 py-3 flex flex-col gap-3">
+        <a href="#home" class="py-2">Home</a>
+        <a href="#about" class="py-2">About</a>
+        <a href="#report" class="py-2">Report</a>
+        <a href="#dashboard" class="py-2">Dashboard</a>
+        <a href="auth.html" class="bg-blue-600 text-white text-center px-4 py-2 rounded hover:bg-blue-700">Login / Signup</a>
+
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Home / Hero -->
+    <section id="home" class="bg-indigo-50">
+      <div class="max-w-6xl mx-auto px-4 py-10 md:py-16 grid gap-8 md:grid-cols-2 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight">Civic Clarity</h1>
+          <p class="mt-3 text-gray-600">Report civic issues and track resolutions easily. Your voice for a better community.</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#report" class="inline-flex items-center gap-1 bg-blue-600 text-white px-5 py-3 rounded-lg hover:bg-blue-700 transition">
+              Report an Issue <span class="material-icons text-base">arrow_forward</span>
+            </a>
+            <a href="#about" class="inline-flex items-center gap-1 bg-gray-100 text-gray-800 px-5 py-3 rounded-lg hover:bg-gray-200 transition">
+              Learn More
+            </a>
+          </div>
+          <div class="mt-8 grid gap-4 md:grid-cols-3">
+            <div class="bg-white rounded-xl shadow p-4">
+              <div class="material-icons text-blue-600">edit_location</div>
+              <p class="mt-2 font-medium">Streamlined Reporting</p>
+              <p class="text-sm text-gray-600">Submit issues with details, photos, and locations.</p>
+            </div>
+            <div class="bg-white rounded-xl shadow p-4">
+              <div class="material-icons text-blue-600">search</div>
+              <p class="mt-2 font-medium">Transparent Tracking</p>
+              <p class="text-sm text-gray-600">Follow status from submission to resolution.</p>
+            </div>
+            <div class="bg-white rounded-xl shadow p-4">
+              <div class="material-icons text-blue-600">groups</div>
+              <p class="mt-2 font-medium">Community Engagement</p>
+              <p class="text-sm text-gray-600">See reports from others and support them.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="w-full aspect-[3/2] rounded-xl bg-gray-200 grid place-items-center text-4xl text-gray-400">600 × 400</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-12 md:py-16">
+      <div class="max-w-4xl mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center">What We Do</h2>
+        <p class="text-center text-gray-600 mt-3 max-w-2xl mx-auto">Civic Clarity provides a transparent platform for citizens to report infrastructure and public service issues. We connect you with local authorities to ensure your concerns are heard and resolved efficiently.</p>
+
+        <div class="mt-8 grid gap-5 md:grid-cols-3">
+          <div class="bg-white rounded-xl shadow p-6">
+            <div class="flex items-center gap-2">
+              <span class="material-icons text-blue-600">edit_note</span>
+              <h3 class="font-semibold text-lg">1. Report an Issue</h3>
+            </div>
+            <p class="mt-2 text-gray-600 text-sm">Submit details, upload photos, and pinpoint the location on a map.</p>
+          </div>
+          <div class="bg-white rounded-xl shadow p-6">
+            <div class="flex items-center gap-2">
+              <span class="material-icons text-blue-600">verified_user</span>
+              <h3 class="font-semibold text-lg">2. Admin Review</h3>
+            </div>
+            <p class="mt-2 text-gray-600 text-sm">Our team reviews and assigns the issue to the right department.</p>
+          </div>
+          <div class="bg-white rounded-xl shadow p-6">
+            <div class="flex items-center gap-2">
+              <span class="material-icons text-blue-600">done_all</span>
+              <h3 class="font-semibold text-lg">3. Resolution</h3>
+            </div>
+            <p class="mt-2 text-gray-600 text-sm">Status updates keep you informed until the issue is resolved.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Report -->
+    <section id="report" class="py-12 md:py-16 bg-indigo-50">
+      <div class="max-w-4xl mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center">Report an Issue</h2>
+        <p class="text-center text-gray-600 mt-3">Provide details and pinpoint the location. An admin will review and update the status.</p>
+
+        <form id="reportForm" class="mt-8 bg-white rounded-2xl shadow p-6 grid gap-4">
+          <div>
+            <label class="block text-sm font-medium mb-1">Name</label>
+            <input type="text" name="name" required class="w-full rounded-lg border border-gray-200 bg-indigo-50/40 px-3 py-2 outline-none focus:border-blue-500">
+          </div>
+          <div class="grid gap-4 md:grid-cols-2">
+            <div>
+              <label class="block text-sm font-medium mb-1">Contact</label>
+              <input type="text" name="contact" required class="w-full rounded-lg border border-gray-200 bg-indigo-50/40 px-3 py-2 outline-none focus:border-blue-500">
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-1">Address</label>
+              <input type="text" name="address" class="w-full rounded-lg border border-gray-200 bg-indigo-50/40 px-3 py-2 outline-none focus:border-blue-500">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-medium mb-1">Location</label>
+            <div class="w-full h-48 md:h-64 rounded-xl bg-gray-300 grid place-items-center text-4xl text-gray-500 relative">
+              800 × 400
+              <span class="material-icons text-red-500 absolute">location_on</span>
+            </div>
+            <p class="text-xs text-gray-500 mt-1">Drag the pin to the exact location of the issue.</p>
+          </div>
+
+          <div class="grid gap-4 md:grid-cols-2">
+            <div>
+              <label class="block text-sm font-medium mb-1">Type of Issue</label>
+              <select name="issueType" class="w-full rounded-lg border border-gray-200 bg-indigo-50/40 px-3 py-2 outline-none focus:border-blue-500">
+                <option value="">Select a type</option>
+                <option>Pothole</option>
+                <option>Garbage</option>
+                <option>Street Light</option>
+                <option>Water Leakage</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-1">Upload Image</label>
+              <input type="file" name="image" class="w-full rounded-lg border border-gray-200 bg-indigo-50/40 px-3 py-2">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-medium mb-1">Description</label>
+            <textarea name="description" rows="4" class="w-full rounded-lg border border-gray-200 bg-indigo-50/40 px-3 py-2 outline-none focus:border-blue-500" placeholder="Describe the issue in detail."></textarea>
+          </div>
+
+          <button class="mt-2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-medium px-5 py-3 rounded-xl hover:from-blue-700 hover:to-indigo-700 transition">
+            Submit Report
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="py-12 md:py-16">
+      <div class="max-w-4xl mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center">Dashboard</h2>
+        <p class="text-center text-gray-600 mt-2">Track your reported issues and view community reports.</p>
+
+        <!-- Tabs -->
+        <div class="mt-6 bg-white/60 rounded-xl p-1 flex gap-1">
+          <button id="tabUser" class="flex-1 py-2 rounded-lg bg-white shadow text-sm font-medium">My Reports</button>
+          <button id="tabAdmin" class="flex-1 py-2 rounded-lg text-sm font-medium">Admin Panel</button>
+        </div>
+
+        <!-- Cards list -->
+        <div id="cards" class="mt-6 grid gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-gray-100 border-t border-gray-200">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-center text-sm text-gray-500">
+      &copy; <span id="year"></span> Civic Clarity. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- App JS -->
+  <script src="main.js"></script>
+</body>
+</html>
